@@ -57,14 +57,23 @@ PROCEDURE
  Refer Algorithms and write code for the experiment. 
  Open SCILAB in System 
  Type your code in New Editor 
- Save the file 
+ Save the file
+# CODE
+<img width="915" height="1280" alt="image" src="https://github.com/user-attachments/assets/b021493b-2e03-4d11-85c0-e607ad266b22" />
+<img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/17e59bbc-0206-4048-8fa6-83c380431f47" />
+
 # TABULATION
+<img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/0af04605-44ee-402e-8856-c17fbe4459ef" />
 
 # CALCULATION
+<img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/628c4699-876f-4561-9451-be23d5d8ca9b" />
+<img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/5c024f16-1d98-480f-9521-11ddbbc23b65" />
 
 # MODEL GRAPH 
+<img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/54437d9c-e758-4d5f-8362-1b34278bbfde" />
 
 # RESULT
+<img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/0f46fa6b-15da-4dd5-8efb-edb6e8d61fef" />
 
 
 
